@@ -27,12 +27,12 @@ Comparing to v1 (`in_place=False`):
 |  6  |   631/437  |   119/ 964  |   48/1150  |   11/2033  |    P40 (2 streams)    |
 
 ### config
-1. NVIDIA A100-SXM4-80GB, driver 516.94, windows server 2022, dfttest2 v2
-2. NVIDIA V100-SXM2-32GB, driver 516.94, windows server 2022, dfttest2 v2
-3. NVIDIA RTX 3090, driver 516.59, windows 10 ltsc 2021, dfttest2 v2
-4. NVIDIA A10G, driver 516.94, windows server 2022, dfttest2 v2
-5. NVIDIA T4, driver 516.94, windows server 2022, dfttest2 v2
-6. NVIDIA P40, driver 516.94, windows server 2019, dfttest2 v2
+1. NVIDIA A100-SXM4-80GB, driver 516.94, windows server 2022, dfttest2 v2 `NVRTC`
+2. NVIDIA V100-SXM2-32GB, driver 516.94, windows server 2022, dfttest2 v2 `NVRTC`
+3. NVIDIA RTX 3090, driver 516.59, windows 10 ltsc 2021, dfttest2 v2 `NVRTC`
+4. NVIDIA A10G, driver 516.94, windows server 2022, dfttest2 v2 `NVRTC`
+5. NVIDIA T4, driver 516.94, windows server 2022, dfttest2 v2 `NVRTC`
+6. NVIDIA P40, driver 516.94, windows server 2019, dfttest2 v2 `NVRTC`
 
 ## v1
 `dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, [AmusementClub Tools 2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
