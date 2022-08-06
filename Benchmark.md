@@ -1,3 +1,40 @@
+## v2
+`dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, [AmusementClub Tools 2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
+
+data format: fps / memory
+
+### single stream
+Comparing to v1 (`in_place=False`):
+| ID  |       tbsize=1      |       tbsize=3      |       tbsize=5       |       tbsize=7      |    device   |
+|:---:|:-------------------:|:-------------------:|:--------------------:|:-------------------:|:-----------:|
+|  1  | 651/848 -> 1133/552 | 196/1693 -> 423/821 | 120/2537 -> 246/1089 | 86/3380 -> 118/1356 |  A100 80GB  |
+|  2  | 214/682 ->  661/386 |  60/1527 -> 304/655 |  36/2371 -> 186/ 923 | 26/3214 ->  44/1190 |     A10G    |
+|  3  | 293/740 ->  709/444 |  86/1585 -> 276/713 |  53/2429 -> 151/ 981 | 38/3272 ->  35/1248 |  V100 32GB  |
+|  4  | 297/689 ->  395/306 |  83/1546 -> 195/674 |  52/2390 -> 122/1101 | 39/3232 ->  44/1361 |    3090*    |
+|  5  | 104/535 ->  359/238 |  28/1379 -> 134/507 |  17/2223 ->  74/ 775 | 12/3066 ->  20/1042 |      T4     |
+|  6  |  82/583 ->  437/291 |  24/1428 -> 105/560 |  14/2272 ->  45/ 828 | 10/3115 ->  11/1095 |     P40     |
+
+(*) limited by PCI-E bandwidth
+
+### multiple streams
+| ID  |  tbsize=1  |   tbsize=3  |  tbsize=5  |  tbsize=7  |         device        |
+|:---:|:----------:|:-----------:|:----------:|:----------:|:---------------------:|
+|  1  |  1995/824  |   636/1629  |  349/2433  |  135/3232  | A100 80GB (3 streams) |
+|  2  |  1654/688  |   596/1225  |  331/1761  |  130/2294  | A100 80GB (2 streams) |
+|  3  |   970/522  |   448/1059  |  258/1595  |   40/2128  |    A10G (2 streams)   |
+|  4  |  1041/580  |   371/1117  |  208/1653  |   37/2186  | V100 80GB (2 streams) |
+|  5  |   445/374  |   170/ 911  |   82/1447  |   21/1980  |     T4 (2 streams)    |
+|  6  |   631/437  |   119/ 964  |   48/1150  |   11/2033  |    P40 (2 streams)    |
+
+### config
+1. NVIDIA A100-SXM4-80GB, driver 516.94, windows server 2022, dfttest2 v2
+2. NVIDIA V100-SXM2-32GB, driver 516.94, windows server 2022, dfttest2 v2
+3. NVIDIA RTX 3090, driver 516.59, windows 10 ltsc 2021, dfttest2 v2
+4. NVIDIA A10G, driver 516.94, windows server 2022, dfttest2 v2
+5. NVIDIA T4, driver 516.94, windows server 2022, dfttest2 v2
+6. NVIDIA P40, driver 516.94, windows server 2019, dfttest2 v2
+
+## v1
 `dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, [AmusementClub Tools 2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
 
 data format: (`out-of-place` fps / memory (`in-place` fps / memory))
@@ -21,6 +58,7 @@ data format: (`out-of-place` fps / memory (`in-place` fps / memory))
 | 16  | 180/1170           |  56/1626            |  30/2059            |  21/2521           |  CooperLake |
 | 17  | 180/2554           |  53/2849            |  32/3263            |  23/3716           |  CooperLake |
 
+### config
 1. NVIDIA A100-SXM4-80GB, driver 516.31, windows server 2022, dfttest2 v1
 2. NVIDIA A30, driver 516.31, windows 10 ltsc 2021, dfttest2 v1
 3. NVIDIA V100-SXM2-32GB, driver 516.31, windows server 2022, dfttest2 v1
