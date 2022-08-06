@@ -4,7 +4,7 @@
 data format: fps / memory
 
 ### single stream
-Comparing to v1 (`in_place=False`):
+Comparing to v1 (`backend=Backend.cuFFT(in_place=False)`):
 | ID  |       tbsize=1      |       tbsize=3      |       tbsize=5       |       tbsize=7      |    device   |
 |:---:|:-------------------:|:-------------------:|:--------------------:|:-------------------:|:-----------:|
 |  1  | 651/848 -> 1133/552 | 196/1693 -> 423/821 | 120/2537 -> 246/1089 | 86/3380 -> 118/1356 |  A100 80GB  |
