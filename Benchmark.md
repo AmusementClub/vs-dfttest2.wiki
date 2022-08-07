@@ -1,5 +1,5 @@
 ## v2
-`dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, [AmusementClub Tools 2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
+`dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0], backend=Backend.NVRTC())`, [AmusementClub Tools 2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
 
 data format: fps / memory
 
