@@ -1,3 +1,34 @@
+## v3
+`dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, AmusementClub Tools [2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
+
+data format: fps / memory
+
+Comparing to v2 (`backend=Backend.NVRTC()`):
+
+### single stream
+| ID  |       tbsize=1       |      tbsize=3      |       tbsize=5       |       tbsize=7       |    device   |
+|:---:|:--------------------:|:------------------:|:--------------------:|:--------------------:|:-----------:|
+|  1  | 1133/552 -> 1010/551 | 423/821 -> 463/819 | 246/1089 -> 287/1087 | 118/1356 -> 190/1354 |  A100 80GB  |
+|  2  |  661/386 ->  596/384 | 304/655 -> 320/653 | 186/ 923 -> 212/ 921 |  44/1190 -> 111/1188 |     A10G    |
+|  3  |  359/238 ->  371/236 | 134/507 -> 168/505 |  74/ 775 ->  92/ 773 |  20/1042 ->  47/1040 |      T4     |
+|  4  |  437/291 ->  417/291 | 105/560 -> 161/560 |  45/ 828 ->  53/ 828 |  11/1095 ->  15/1095 |     P40     |
+
+### multiple streams
+| ID  |       tbsize=1       |        tbsize=3       |       tbsize=5       |       tbsize=7       |         device        |
+|:---:|:--------------------:|:---------------------:|:--------------------:|:--------------------:|:---------------------:|
+|  1  | 1995/824 -> 1880/823 |  636/1629 -> 723/1627 | 349/2433 -> 434/2431 | 135/3232 -> 267/2320 | A100 80GB (3 streams) |
+|  2  | 1654/688 -> 1537/687 |  596/1225 -> 668/1223 | 331/1761 -> 404/1759 | 130/2294 -> 250/2292 | A100 80GB (2 streams) |
+|  3  |  970/522 -> 980/520  |  448/1059 -> 498/1057 | 258/1595 -> 326/1593 |  40/2128 -> 136/2126 |    A10G (2 streams)   |
+|  4  |  445/374 ->  468/372 |  170/ 911 -> 225/ 909 |  82/1447 -> 109/1445 |  21/1980 ->  52/1978 |     T4 (2 streams)    |
+|  5  |  631/437 ->  606/427 |  119/ 964 -> 201/ 964 |  48/1150 ->  57/1500 |  11/2033 ->  15/2033 |    P40 (2 streams)    |
+
+### config
+1. NVIDIA A100-SXM4-80GB, driver 516.94, windows server 2022, dfttest2 v3 `NVRTC`
+4. NVIDIA A10G, driver 516.94, windows server 2022, dfttest2 v3 `NVRTC`
+5. NVIDIA T4, driver 516.94, windows server 2022, dfttest2 v3 `NVRTC`
+6. NVIDIA P40, driver 516.94, windows server 2019, dfttest2 v3 `NVRTC`
+
+
 ## v2
 `dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, [AmusementClub Tools 2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
 
@@ -33,6 +64,7 @@ Comparing to v1 (`backend=Backend.cuFFT(in_place=False)`):
 4. NVIDIA A10G, driver 516.94, windows server 2022, dfttest2 v2 `NVRTC`
 5. NVIDIA T4, driver 516.94, windows server 2022, dfttest2 v2 `NVRTC`
 6. NVIDIA P40, driver 516.94, windows server 2019, dfttest2 v2 `NVRTC`
+
 
 ## v1
 `dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, [AmusementClub Tools 2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
