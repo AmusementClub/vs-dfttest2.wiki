@@ -74,8 +74,8 @@ Comparing to v1 (`backend=Backend.cuFFT(in_place=False)`):
 4. NVIDIA A10G, driver 516.94, windows server 2022, dfttest2 v2 `NVRTC`
 5. NVIDIA T4, driver 516.94, windows server 2022, dfttest2 v2 `NVRTC`
 6. NVIDIA P40, driver 516.94, windows server 2019, dfttest2 v2 `NVRTC`
-7. NVIDIA RTX 2080 Ti, driver 516.94, windows 10 ltsc 2021, dfttest2 v3 `NVRTC`
-8. NVIDIA GTX 1080 Ti, driver 516.94, windows 10 ltsc 2021, dfttest2 v3 `NVRTC`
+7. NVIDIA RTX 2080 Ti, driver 516.94, windows 10 ltsc 2021, dfttest2 v2 `NVRTC`
+8. NVIDIA GTX 1080 Ti, driver 516.94, windows 10 ltsc 2021, dfttest2 v2 `NVRTC`
 
 
 ## v1
