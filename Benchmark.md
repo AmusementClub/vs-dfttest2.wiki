@@ -1,3 +1,79 @@
+## v4
+`dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, AmusementClub Tools [2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
+
+data format: fps
+
+### case 1
+
+cpu: intel xeon ice lake 16c @ 2.90GHz
+
+| ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
+|:--:|:--------:|:--------:|:--------:|:--------:|:-----------------------------:|
+|  1 |   118.1  |   38.2   |   22.1   |   14.9   |      vs-dfttest v7 (avx2)     |
+|  2 |   243.0  |   99.5   |   54.1   |   34.4   |         v4 cpu (avx2)         |
+|  3 |   346.6  |  132.0   |   79.9   |   55.8   | v4 cpu (avx-512) native build |
+
+### case 2
+
+cpu: amd epyc zen3 16c @ 2.65GHz
+
+| ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |         description        |
+|:--:|:--------:|:--------:|:--------:|:--------:|:--------------------------:|
+|  1 |   147.9  |   42.9   |   26.1   |   19.7   |    vs-dfttest v7 (avx2)    |
+|  2 |   205.8  |   89.2   |   51.6   |   34.0   |        v4 cpu (avx2)       |
+|  2 |   187.8  |   85.6   |   50.9   |   33.6   | v4 cpu (avx2) native build |
+
+### case 3
+
+cpu: intel xeon cooper lake 16c @ 3.30GHz
+
+| ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
+|:--:|:--------:|:--------:|:--------:|:--------:|:-----------------------------:|
+|  1 |   123.1  |   36.7   |   21.2   |   13.8   |         vs-dfttest v7         |
+|  2 |   213.7  |   82.0   |   44.5   |   28.6   |         v4 cpu (avx2)         |
+|  3 |   362.3  |  137.4   |   74.6   |   46.7   | v4 cpu (avx-512) native build |
+
+### case 4
+
+cpu: amd epyc zen2 16c @ 2.80GHz
+
+| ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |         description        |
+|:--:|:--------:|:--------:|:--------:|:--------:|:--------------------------:|
+|  1 |   128.7  |   37.7   |   23.5   |   15.5   |    vs-dfttest v7 (avx2)    |
+|  2 |   164.4  |   73.3   |   44.8   |   30.0   |        v4 cpu (avx2)       |
+|  3 |   174.1  |   85.5   |   50.1   |   32.4   | v4 cpu (avx2) native build |
+
+### case 5
+
+cpu: intel xeon broadwell 16c @ 2.30GHz
+
+| ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |         description        |
+|:--:|:--------:|:--------:|:--------:|:--------:|:--------------------------:|
+|  1 |    78.6  |   23.7   |   13.5   |    8.8   |    vs-dfttest v7 (avx2)    |
+|  2 |   150.0  |   58.3   |   31.1   |   16.1   |        v4 cpu (avx2)       |
+|  3 |   149.5  |   57.7   |   31.0   |   17.7   | v4 cpu (avx2) native build |
+
+### case 6
+
+cpu: intel xeon ivy bridge 16c (8c/socket x 2 sockets) @ 2.80GHz
+
+| ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description         |
+|:--:|:--------:|:--------:|:--------:|:--------:|:----------------------------:|
+|  1 |    81.4  |   23.8   |   14.1   |    9.6   |     vs-dfttest v7 (sse2)     |
+|  2 |   117.8  |   44.0   |   24.3   |   14.3   |   v4 cpu (avx) native build  |
+|  3 |    72.6  |   27.1   |   15.2   |    9.3   | v4 cpu (sse4.1) native build |
+
+### case 7
+
+cpu: amd epyc zen1 16c @ 2.20GHz
+
+| ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description         |
+|:--:|:--------:|:--------:|:--------:|:--------:|:----------------------------:|
+|  1 |    76.2  |   21.1   |   14.2   |    9.8   |     vs-dfttest v7 (avx2)     |
+|  2 |    93.8  |   37.9   |   21.8   |   14.3   |         v4 cpu (avx2)        |
+|  3 |    93.8  |   37.0   |   21.7   |   14.0   |  v4 cpu (avx2) native build  |
+|  4 |    82.5  |   30.6   |   18.1   |   11.6   | v4 cpu (sse4.1) native build |
+
 ## v3
 `dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, AmusementClub Tools [2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
 
