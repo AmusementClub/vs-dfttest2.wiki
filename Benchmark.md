@@ -5,7 +5,7 @@ data format: fps
 
 ### case 1
 
-cpu: intel xeon sapphire rapids 16c @ 1.60GHz
+cpu: intel xeon sapphire rapids 16c @ 1.90GHz
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
 |:--:|:--------:|:--------:|:--------:|:--------:|:-----------------------------:|
