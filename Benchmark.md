@@ -5,6 +5,16 @@ data format: fps
 
 ### case 1
 
+cpu: intel xeon sapphire rapids 16c @ 1.60GHz (no hyper-threading, DDR4-4000)
+
+| ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
+|:--:|:--------:|:--------:|:--------:|:--------:|:-----------------------------:|
+|  1 |   106.5  |   32.5   |   18.8   |   12.6   |      vs-dfttest v7 (avx2)     |
+|  2 |   217.8  |   87.2   |   38.4   |   23.4   |         v4 cpu (avx2)         |
+|  3 |   234.2  |   97.2   |   59.0   |   40.6   | v4 cpu (avx-512) native build |
+
+### case 2
+
 cpu: intel xeon ice lake 16c @ 2.90GHz
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
@@ -13,7 +23,7 @@ cpu: intel xeon ice lake 16c @ 2.90GHz
 |  2 |   243.0  |   99.5   |   54.1   |   34.4   |         v4 cpu (avx2)         |
 |  3 |   346.6  |  132.0   |   79.9   |   55.8   | v4 cpu (avx-512) native build |
 
-### case 2
+### case 3
 
 cpu: amd epyc zen3 16c @ 2.65GHz
 
@@ -23,7 +33,7 @@ cpu: amd epyc zen3 16c @ 2.65GHz
 |  2 |   205.8  |   89.2   |   51.6   |   34.0   |        v4 cpu (avx2)       |
 |  2 |   187.8  |   85.6   |   50.9   |   33.6   | v4 cpu (avx2) native build |
 
-### case 3
+### case 4
 
 cpu: intel xeon cooper lake 16c @ 3.30GHz
 
@@ -33,7 +43,7 @@ cpu: intel xeon cooper lake 16c @ 3.30GHz
 |  2 |   213.7  |   82.0   |   44.5   |   28.6   |         v4 cpu (avx2)         |
 |  3 |   362.3  |  137.4   |   74.6   |   46.7   | v4 cpu (avx-512) native build |
 
-### case 4
+### case 5
 
 cpu: amd epyc zen2 16c @ 2.80GHz
 
@@ -43,7 +53,7 @@ cpu: amd epyc zen2 16c @ 2.80GHz
 |  2 |   164.4  |   73.3   |   44.8   |   30.0   |        v4 cpu (avx2)       |
 |  3 |   174.1  |   85.5   |   50.1   |   32.4   | v4 cpu (avx2) native build |
 
-### case 5
+### case 6
 
 cpu: intel xeon broadwell 16c @ 2.30GHz
 
@@ -53,7 +63,7 @@ cpu: intel xeon broadwell 16c @ 2.30GHz
 |  2 |   150.0  |   58.3   |   31.1   |   16.1   |        v4 cpu (avx2)       |
 |  3 |   149.5  |   57.7   |   31.0   |   17.7   | v4 cpu (avx2) native build |
 
-### case 6
+### case 7
 
 cpu: intel xeon ivy bridge 16c (8c/socket x 2 sockets) @ 2.80GHz
 
@@ -63,7 +73,7 @@ cpu: intel xeon ivy bridge 16c (8c/socket x 2 sockets) @ 2.80GHz
 |  2 |   117.8  |   44.0   |   24.3   |   14.3   |   v4 cpu (avx) native build  |
 |  3 |    72.6  |   27.1   |   15.2   |    9.3   | v4 cpu (sse4.1) native build |
 
-### case 7
+### case 8
 
 cpu: amd epyc zen1 16c @ 2.20GHz
 
