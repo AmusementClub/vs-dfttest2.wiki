@@ -5,7 +5,7 @@ data format: fps
 
 ### case 1
 
-cpu: intel xeon sapphire rapids 16c @ 1.60GHz (no hyper-threading, DDR4-4000)
+cpu: intel xeon sapphire rapids 16c @ 1.90GHz (no hyper-threading, DDR4-4000)
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
 |:--:|:--------:|:--------:|:--------:|:--------:|:-----------------------------:|
