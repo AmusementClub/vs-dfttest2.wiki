@@ -1,3 +1,40 @@
+## v5
+`dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, AmusementClub Tools [2023H1p](https://github.com/AmusementClub/tools/releases/tag/2023H1p)
+
+data format: fps
+
+### case 1
+
+cpu: amd epyc zen4 16c @ 3.40GHz
+
+| ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
+|:--:|:--------:|:--------:|:--------:|:--------:|:-----------------------------:|
+|  1 |   189.1  |   50.8   |   30.9   |   22.4   |      vs-dfttest v7 (avx2)     |
+|  2 |   355.1  |  135.7   |   80.7   |   47.4   |         v5 cpu (avx2)         |
+|  3 |   470.8  |  172.2   |  100.1   |   66.1   |       v5 cpu (avx-512)        |
+
+### case 2
+
+cpu: intel xeon sapphire rapids 16c @ 2.70GHz
+
+| ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
+|:--:|:--------:|:--------:|:--------:|:--------:|:-----------------------------:|
+|  1 |   138.3  |   45.4   |   27.5   |   18.4   |      vs-dfttest v7 (avx2)     |
+|  2 |   294.2  |  116.6   |   62.0   |   38.3   |         v5 cpu (avx2)         |
+|  3 |   423.7  |  151.9   |   90.9   |   59.9   |       v5 cpu (avx-512)        |
+
+### case 3 (arm)
+ARM64 cpus (32c, clang-16-20221005052905 `-march=native -ffast-math`, ubuntu)
+
+| ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |     device     |
+|:--:|:--------:|:--------:|:--------:|:--------:|:--------------:|
+|  1 |   257.2  |   93.3   |   52.4   |   31.5   |   Graviton 3   |
+|  2 |   215.8  |   77.3   |   44.2   |   27.6   |   Yitian 710   |
+|  3 |   192.5  |   72.5   |   40.6   |   25.8   |  Ampere Altra  |
+|  4 |   175.3  |   64.2   |   36.9   |   23.5   |   Graviton 2   |
+|  5 |   127.8  |   47.3   |   26.2   |   15.3   |   Kunpeng 920  |
+|  6 |    37.2  |   12.9   |    5.7   |    2.9   | Graviton (16c) |
+
 ## v4
 `dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, AmusementClub Tools [2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
 
