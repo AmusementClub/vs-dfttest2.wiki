@@ -9,7 +9,7 @@ cpu: amd epyc zen4 16c @ 3.40GHz
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
 |:--:|:--------:|:--------:|:--------:|:--------:|:-----------------------------:|
-|  1 |   189.1  |   50.8   |   30.9   |   22.4   |      vs-dfttest v7 (avx2)     |
+|  1 |   189.1  |   50.8   |   30.9   |   22.4   |      vs-dfttest r7 (avx2)     |
 |  2 |   355.1  |  135.7   |   80.7   |   47.4   |         v5 cpu (avx2)         |
 |  3 |   470.8  |  172.2   |  100.1   |   66.1   |       v5 cpu (avx-512)        |
 
@@ -19,7 +19,7 @@ cpu: intel xeon sapphire rapids 16c @ 2.70GHz
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
 |:--:|:--------:|:--------:|:--------:|:--------:|:-----------------------------:|
-|  1 |   138.3  |   45.4   |   27.5   |   18.4   |      vs-dfttest v7 (avx2)     |
+|  1 |   138.3  |   45.4   |   27.5   |   18.4   |      vs-dfttest r7 (avx2)     |
 |  2 |   294.2  |  116.6   |   62.0   |   38.3   |         v5 cpu (avx2)         |
 |  3 |   423.7  |  151.9   |   90.9   |   59.9   |       v5 cpu (avx-512)        |
 
@@ -46,7 +46,7 @@ cpu: intel xeon sapphire rapids 16c @ 1.90GHz (no hyper-threading, DDR4-4000)
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
 |:--:|:--------:|:--------:|:--------:|:--------:|:-----------------------------:|
-|  1 |   106.5  |   32.5   |   18.8   |   12.6   |      vs-dfttest v7 (avx2)     |
+|  1 |   106.5  |   32.5   |   18.8   |   12.6   |      vs-dfttest r7 (avx2)     |
 |  2 |   217.8  |   87.2   |   38.4   |   23.4   |         v4 cpu (avx2)         |
 |  3 |   234.2  |   97.2   |   59.0   |   40.6   | v4 cpu (avx-512) native build |
 
@@ -56,7 +56,7 @@ cpu: intel xeon ice lake 16c @ 2.90GHz
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
 |:--:|:--------:|:--------:|:--------:|:--------:|:-----------------------------:|
-|  1 |   118.1  |   38.2   |   22.1   |   14.9   |      vs-dfttest v7 (avx2)     |
+|  1 |   118.1  |   38.2   |   22.1   |   14.9   |      vs-dfttest r7 (avx2)     |
 |  2 |   243.0  |   99.5   |   54.1   |   34.4   |         v4 cpu (avx2)         |
 |  3 |   346.6  |  132.0   |   79.9   |   55.8   | v4 cpu (avx-512) native build |
 
@@ -66,7 +66,7 @@ cpu: amd epyc zen3 16c @ 2.65GHz
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |         description        |
 |:--:|:--------:|:--------:|:--------:|:--------:|:--------------------------:|
-|  1 |   147.9  |   42.9   |   26.1   |   19.7   |    vs-dfttest v7 (avx2)    |
+|  1 |   147.9  |   42.9   |   26.1   |   19.7   |    vs-dfttest r7 (avx2)    |
 |  2 |   205.8  |   89.2   |   51.6   |   34.0   |        v4 cpu (avx2)       |
 |  2 |   187.8  |   85.6   |   50.9   |   33.6   | v4 cpu (avx2) native build |
 
@@ -76,7 +76,7 @@ cpu: intel xeon cooper lake 16c @ 3.30GHz
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description          |
 |:--:|:--------:|:--------:|:--------:|:--------:|:-----------------------------:|
-|  1 |   123.1  |   36.7   |   21.2   |   13.8   |         vs-dfttest v7         |
+|  1 |   123.1  |   36.7   |   21.2   |   13.8   |         vs-dfttest r7         |
 |  2 |   213.7  |   82.0   |   44.5   |   28.6   |         v4 cpu (avx2)         |
 |  3 |   362.3  |  137.4   |   74.6   |   46.7   | v4 cpu (avx-512) native build |
 
@@ -86,7 +86,7 @@ cpu: amd epyc zen2 16c @ 2.80GHz
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |         description        |
 |:--:|:--------:|:--------:|:--------:|:--------:|:--------------------------:|
-|  1 |   128.7  |   37.7   |   23.5   |   15.5   |    vs-dfttest v7 (avx2)    |
+|  1 |   128.7  |   37.7   |   23.5   |   15.5   |    vs-dfttest r7 (avx2)    |
 |  2 |   164.4  |   73.3   |   44.8   |   30.0   |        v4 cpu (avx2)       |
 |  3 |   174.1  |   85.5   |   50.1   |   32.4   | v4 cpu (avx2) native build |
 
@@ -96,7 +96,7 @@ cpu: intel xeon broadwell 16c @ 2.30GHz
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |         description        |
 |:--:|:--------:|:--------:|:--------:|:--------:|:--------------------------:|
-|  1 |    78.6  |   23.7   |   13.5   |    8.8   |    vs-dfttest v7 (avx2)    |
+|  1 |    78.6  |   23.7   |   13.5   |    8.8   |    vs-dfttest r7 (avx2)    |
 |  2 |   150.0  |   58.3   |   31.1   |   16.1   |        v4 cpu (avx2)       |
 |  3 |   149.5  |   57.7   |   31.0   |   17.7   | v4 cpu (avx2) native build |
 
@@ -106,7 +106,7 @@ cpu: intel xeon ivy bridge 16c (8c/socket x 2 sockets) @ 2.80GHz
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description         |
 |:--:|:--------:|:--------:|:--------:|:--------:|:----------------------------:|
-|  1 |    81.4  |   23.8   |   14.1   |    9.6   |     vs-dfttest v7 (sse2)     |
+|  1 |    81.4  |   23.8   |   14.1   |    9.6   |     vs-dfttest r7 (sse2)     |
 |  2 |   117.8  |   44.0   |   24.3   |   14.3   |   v4 cpu (avx) native build  |
 |  3 |    72.6  |   27.1   |   15.2   |    9.3   | v4 cpu (sse4.1) native build |
 
@@ -116,7 +116,7 @@ cpu: amd epyc zen1 16c @ 2.20GHz
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |          description         |
 |:--:|:--------:|:--------:|:--------:|:--------:|:----------------------------:|
-|  1 |    76.2  |   21.1   |   14.2   |    9.8   |     vs-dfttest v7 (avx2)     |
+|  1 |    76.2  |   21.1   |   14.2   |    9.8   |     vs-dfttest r7 (avx2)     |
 |  2 |    93.8  |   37.9   |   21.8   |   14.3   |         v4 cpu (avx2)        |
 |  3 |    93.8  |   37.0   |   21.7   |   14.0   |  v4 cpu (avx2) native build  |
 |  4 |    82.5  |   30.6   |   18.1   |   11.6   | v4 cpu (sse4.1) native build |
@@ -240,8 +240,8 @@ data format: (`out-of-place` fps / memory (`in-place` fps / memory))
 9. NVIDIA GTX 1080 Ti, driver 516.59, windows 10 ltsc 2021, dfttest2 v1
 10. NVIDIA T4, driver 516.31, windows server 2022, dfttest2 v1
 11. AMD EPYC Zen3 32C, windows server 2022, [neo_DFTTest r7](https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/tag/r7)
-12. AMD EPYC Zen3 32C, windows server 2022, [VapourSynth DFTTest v7](https://github.com/AmusementClub/VapourSynth-DFTTest/releases/tag/r7.AC)
-13. Intel Ice Lake 32C, windows server 2022, [VapourSynth DFTTest v7](https://github.com/AmusementClub/VapourSynth-DFTTest/releases/tag/r7.AC)
+12. AMD EPYC Zen3 32C, windows server 2022, [VapourSynth DFTTest r7](https://github.com/AmusementClub/VapourSynth-DFTTest/releases/tag/r7.AC)
+13. Intel Ice Lake 32C, windows server 2022, [VapourSynth DFTTest r7](https://github.com/AmusementClub/VapourSynth-DFTTest/releases/tag/r7.AC)
 14. Intel Ice Lake 32C, windows server 2022, [neo_DFTTest r7](https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/tag/r7)
-15. Intel Cooper Lake 24C, windows server 2022, [VapourSynth DFTTest v7](https://github.com/AmusementClub/VapourSynth-DFTTest/releases/tag/r7.AC)
+15. Intel Cooper Lake 24C, windows server 2022, [VapourSynth DFTTest r7](https://github.com/AmusementClub/VapourSynth-DFTTest/releases/tag/r7.AC)
 16. Intel Cooper Lake 24C, windows server 2022, [neo_DFTTest r7](https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/tag/r7)
