@@ -24,16 +24,17 @@ cpu: intel xeon sapphire rapids 16c @ 2.70GHz
 |  3 |   423.7  |  151.9   |   90.9   |   59.9   |       v5 cpu (avx-512)        |
 
 ### case 3 (arm)
-ARM64 cpus (32c, clang-16-20221005052905 `-march=native -ffast-math`, ubuntu)
+ARM64 cpus (32c, clang-16-20221005052905 `-march=native -ffast-math`, ubuntu, clang-17-20230622042329 on graviton3e)
 
 | ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |     device     |
 |:--:|:--------:|:--------:|:--------:|:--------:|:--------------:|
-|  1 |   257.2  |   93.3   |   52.4   |   31.5   |   Graviton 3   |
-|  2 |   215.8  |   77.3   |   44.2   |   27.6   |   Yitian 710   |
-|  3 |   192.5  |   72.5   |   40.6   |   25.8   |  Ampere Altra  |
-|  4 |   175.3  |   64.2   |   36.9   |   23.5   |   Graviton 2   |
-|  5 |   127.8  |   47.3   |   26.2   |   15.3   |   Kunpeng 920  |
-|  6 |    37.2  |   12.9   |    5.7   |    2.9   | Graviton (16c) |
+|  1 |   304.1  |  115.1   |   57.5   |   38.1   |   Graviton 3E  |
+|  2 |   257.2  |   93.3   |   52.4   |   31.5   |   Graviton 3   |
+|  3 |   215.8  |   77.3   |   44.2   |   27.6   |   Yitian 710   |
+|  4 |   192.5  |   72.5   |   40.6   |   25.8   |  Ampere Altra  |
+|  5 |   175.3  |   64.2   |   36.9   |   23.5   |   Graviton 2   |
+|  6 |   127.8  |   47.3   |   26.2   |   15.3   |   Kunpeng 920  |
+|  7 |    37.2  |   12.9   |    5.7   |    2.9   | Graviton (16c) |
 
 ## v4
 `dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, AmusementClub Tools [2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
