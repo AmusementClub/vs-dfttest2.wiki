@@ -36,6 +36,16 @@ ARM64 cpus (32c, clang-16-20221005052905 `-march=native -ffast-math`, ubuntu, cl
 |  6 |   127.8  |   47.3   |   26.2   |   15.3   |   Kunpeng 920  |
 |  7 |    37.2  |   12.9   |    5.7   |    2.9   | Graviton (16c) |
 
+### case 4
+
+cpu: hygon c86 7390 32c @ 2.70GHz
+
+(L1i: 32 x 64 KB, L1d: 32 x 32 KB, L2: 32 x 512 KB, L3: 8 x 8 MB)
+
+| ID | tbsize=1 | tbsize=3 | tbsize=5 | tbsize=7 |  description  |
+|:--:|:--------:|:--------:|:--------:|:--------:|:-------------:|
+|  1 |  188.40  |  75.03   |   44.30  |   29.40  | v5 cpu (avx2) |
+
 ## v4
 `dfttest(gray16_1080p, slocation=[0.0, 1.0, 1.0, 10.0])`, AmusementClub Tools [2022H2b3p](https://github.com/AmusementClub/tools/releases/tag/2022H2b3p)
 
